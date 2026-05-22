@@ -1,0 +1,7 @@
+{
+  "api_url": "https://api.coingecko.com/api/v3/simple/price",
+  "coins": "bitcoin,ethereum,solana,cardano,dogecoin",
+  "currency": "usd",
+  "timeout": 10,
+  "output_file": "result.json"
+}

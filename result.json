@@ -1,0 +1,32 @@
+[
+    {
+        "coin": "Bitcoin",
+        "price_usd": 77229,
+        "change_24h": -0.16,
+        "status": "Down"
+    },
+    {
+        "coin": "Ethereum",
+        "price_usd": 2114.69,
+        "change_24h": -0.57,
+        "status": "Down"
+    },
+    {
+        "coin": "Solana",
+        "price_usd": 85.72,
+        "change_24h": 1.11,
+        "status": "Up"
+    },
+    {
+        "coin": "Cardano",
+        "price_usd": 0.247066,
+        "change_24h": -0.85,
+        "status": "Down"
+    },
+    {
+        "coin": "Dogecoin",
+        "price_usd": 0.1043,
+        "change_24h": 0.55,
+        "status": "Up"
+    }
+]
